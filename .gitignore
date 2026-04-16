@@ -1,0 +1,21 @@
+# Compiled binaries
+*.o
+*.exe
+*.out
+standalone_test
+cli_program
+test_program
+
+# Test directories
+test_cli_temp/
+testing.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
