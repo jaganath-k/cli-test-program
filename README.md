@@ -1,21 +1,46 @@
-# CLI Test Program
+# AI Shell - Enhanced CLI Program
 
-A simple command-line interface program written in C with comprehensive test suite.
-
+A comprehensive command-line interface program written in C with full filesystem manipulation capabilities and test suite.
 ## Features
-- `ls` - List directory contents
-- `cd` - Change directory  
-- `pwd` - Print working directory
-- `cat` - Display file contents
-- `help` - Show help menu
-- `exit` - Exit program
 
+### Core Commands
+- `help` - Display help menu
+- `exit` - Exit the shell
+
+### Filesystem Navigation
+- `ls [dir] [-l] [-a]` - List directory contents with options for long format and hidden files
+- `cd [dir]` - Change directory
+- `pwd` - Print current working directory
+
+### File Operations
+- `cat <file>` - Display file contents
+- `cp <src> <dst> [-r] [-i]` - Copy files and directories (recursive, interactive)
+- `mv <src> <dst> [-i]` - Move/rename files (interactive)
+- `rm <file> [-r] [-i]` - Remove files and directories (recursive, interactive)
+
+### Directory Operations
+- `mkdir <dir> [-p]` - Create directories (with parent creation)
+- `rmdir <dir>` - Remove empty directories
+
+### File Information & Manipulation
+- `touch <file>` - Create empty file or update timestamp
+- `stat <file>` - Show detailed file information
+- `fd <pattern> [dir]` - Find files matching pattern (recursive search)
 ## Files
-- `test.c` - Main CLI program
-- `standalone_test.c` - Complete test suite
-- `.gitignore` - Git ignore rules
 
+### Source Code
+- `aishell.c` - Original CLI program with basic commands (ls, cd, pwd, cat, help, exit)
+- `aishell_complete.c` - Enhanced CLI program with all filesystem manipulation commands
+- `standalone_test.c` - Test suite for basic CLI commands
+
+### Test Files
+- `test_aishell_complete.sh` - Bash test script for complete aishell program
+
+### Executables
+- `aishell` - Compiled from aishell.c or aishell_complete.c
+- `standalone_test` - Compiled from standalone_test.c
 ## Compilation
-```bash
-gcc test.c -o cli_program
-gcc standalone_test.c -o standalone_test
+- `gcc aishell.c -o aishell`
+- `gcc aishell_complete.c -o aishell`
+### Basic Version (aishell.c)
+

@@ -1,0 +1,85 @@
+Creating test files...
+
+=== Testing commands ===
+1. Testing ls:
+AI Shell - Enhanced CLI
+Type 'help' for available commands, 'exit' to quit
+
+aishell> Contents of 'test_env':
+===================
+file2.txt
+file1.txt
+===================
+Total: 2 items
+
+aishell> 
+
+2. Testing ls -a:
+AI Shell - Enhanced CLI
+Type 'help' for available commands, 'exit' to quit
+
+aishell> Contents of 'test_env':
+===================
+file2.txt
+.hidden
+file1.txt
+..
+.
+===================
+Total: 5 items
+
+aishell> 
+
+3. Testing cat:
+AI Shell - Enhanced CLI
+Type 'help' for available commands, 'exit' to quit
+
+aishell> 
+=== Contents of 'test_env/file1.txt' ===
+   1: File 1 content
+=== End of file 'test_env/file1.txt' ===
+
+
+=== Contents of 'test_env/file2.txt' ===
+   1: File 2 content
+=== End of file 'test_env/file2.txt' ===
+
+aishell> 
+
+4. Testing cp:
+AI Shell - Enhanced CLI
+Type 'help' for available commands, 'exit' to quit
+
+aishell> Copied 'test_env/file1.txt' to 'test_env/file1_copy.txt'
+aishell> 
+
+5. Testing mv:
+AI Shell - Enhanced CLI
+Type 'help' for available commands, 'exit' to quit
+
+aishell> Successfully moved 'test_env/file1_copy.txt' to 'test_env/renamed.txt'
+aishell> 
+
+6. Testing rm:
+AI Shell - Enhanced CLI
+Type 'help' for available commands, 'exit' to quit
+
+aishell> Removed file 'test_env/renamed.txt'
+aishell> 
+
+7. Testing mkdir:
+AI Shell - Enhanced CLI
+Type 'help' for available commands, 'exit' to quit
+
+aishell> Created directory 'test_env/newdir'
+aishell> 
+
+8. Testing touch:
+AI Shell - Enhanced CLI
+Type 'help' for available commands, 'exit' to quit
+
+aishell> Touched 'test_env/newfile.txt'
+aishell> 
+
+9. Cleanup...
+Test complete!
